@@ -24,4 +24,4 @@ All codes are fully synthesizable and tested. All are open-source codes, free to
 
 Developer
 ---------
-Mitu Raj, iammituraj@gmail.com
+Hemanth , hemanthpariga1@gmail.com
